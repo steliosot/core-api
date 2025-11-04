@@ -1,8 +1,16 @@
 rules:
   - id: "description-presence"
-  name: "Pull Requests Must Have a Description"
-  description: "Pull Requests must have a description."
-  enabled: true
-  severity: "medium"
-  event_types: ["pull_request"]
-  parameters: {}
+    name: "Pull Requests Must Have a Description"
+    description: "Pull Requests must have a description."
+    enabled: true
+    severity: "medium"
+    event_types: ["pull_request"]
+    parameters: {}
+
+  - id: "conventional-commits"
+    description: "Create a PR rule so each PR should have naming conventions in commit message"
+    enabled: true
+    severity: "medium"
+    event_types: ["pull_request"]
+    parameters:
+      pattern: '^[A-Z]+-\d+: .+'
